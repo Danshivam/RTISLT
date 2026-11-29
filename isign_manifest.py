@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import GroupShuffleSplit
 
-BASE_DIR = Path(r"D:\ISLR_DATA\iSign")
+BASE_DIR = Path(r"E:\ISLR_DATA\iSign")
 CSV_PATH = BASE_DIR / "iSign_v1.1.csv"
 POSE_ROOT = BASE_DIR / "iSign-poses_v1.1" / "iSign-poses_v1.1"
 OUTPUT_DIR = BASE_DIR / "metadata"

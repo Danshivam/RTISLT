@@ -20,7 +20,7 @@ def main():
     parser.add_argument("pose_file", help="Full path to one .pose file")
     parser.add_argument(
         "--csv",
-        default=r"D:\ISLR_DATA\iSign\iSign_v1.1.csv",
+        default=r"E:\ISLR_DATA\iSign\iSign_v1.1.csv",
         help="Path to iSign translation CSV",
     )
     args = parser.parse_args()

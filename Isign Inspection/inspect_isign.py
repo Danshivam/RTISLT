@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 from pose_format import Pose
 
-manifest_path = r"D:\ISLR_DATA\iSign\metadata\isign_translation_manifest.csv"
+manifest_path = r"E:\ISLR_DATA\iSign\metadata\isign_translation_manifest.csv"
 
 df = pd.read_csv(manifest_path)
 
@@ -25,7 +25,7 @@ for _, row in samples.iterrows():
     print("Infinite values:", np.isinf(data).sum())
 
 
-pose_path = r"D:\ISLR_DATA\iSign\iSign-poses_v1.1\iSign-poses_v1.1\ovYYEWMtW9M--101.pose"
+pose_path = r"E:\ISLR_DATA\iSign\iSign-poses_v1.1\iSign-poses_v1.1\ovYYEWMtW9M--101.pose"
 
 with open(pose_path, "rb") as f:
     pose = Pose.read(f.read())

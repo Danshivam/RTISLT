@@ -1,7 +1,7 @@
 from pose_format import Pose
 
 pose_path = (
-    r"D:\ISLR_DATA\iSign\iSign-poses_v1.1"
+    r"E:\ISLR_DATA\iSign\iSign-poses_v1.1"
     r"\iSign-poses_v1.1\ovYYEWMtW9M--101.pose"
 )
 

@@ -3,7 +3,7 @@ import numpy as np
 from pose_format import Pose
 
 MANIFEST = (
-    r"D:\ISLR_DATA\iSign\metadata"
+    r"E:\ISLR_DATA\iSign\metadata"
     r"\isign_translation_manifest.csv"
 )
 
